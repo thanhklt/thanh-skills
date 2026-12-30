@@ -1,0 +1,7 @@
+{
+  "name": "thanh-skills",
+  "version": "0.1.0",
+  "description": "Bộ skill được mình sử dụng cá nhân cho quá trình học và lập trình",
+  "skills": "./skills/",
+  "license": "MIT"
+}

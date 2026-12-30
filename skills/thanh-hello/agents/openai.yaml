@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thanh Hello"
+  short_description: "Chạy thử lời chào tiếng Việt của Thanh Skills"
+  default_prompt: "Dùng $thanh-hello để gửi lời chào cho Minh."
